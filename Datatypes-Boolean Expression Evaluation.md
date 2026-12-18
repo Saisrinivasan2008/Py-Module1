@@ -26,7 +26,8 @@ print("c:",c)
 print("d:",d)
 ```
 ## Output
-<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
+<img width="162" height="132" alt="Screenshot 2026-12-18 115436" src="https://github.com/user-attachments/assets/89b490ad-c486-4cb4-b9c3-1e45d6680128" />
+
 
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
